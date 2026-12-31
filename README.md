@@ -1,2 +1,5 @@
-# makefun-live
-Live heartbeat of the make.fun hunter (updated every 5 minutes)
+# make.fun Hunter — Live
+
+نبض حي لصيّاد المسابقات. الملف يتحدث تلقائياً كل 5 دقائق.
+
+- [LIVE_STATUS.md](LIVE_STATUS.md)
