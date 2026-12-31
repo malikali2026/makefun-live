@@ -1,12 +1,12 @@
 # 🟢 الصيّاد يعمل — Live Status
 
-**آخر نبضة:** 2027-01-01 00:45:14 بتوقيت اليمن (UTC+3)
-**UTC:** 2026-12-31 21:45:14
+**آخر نبضة:** 2027-01-01 02:17:54 بتوقيت اليمن (UTC+3)
+**UTC:** 2026-12-31 23:17:54
 
-- **الحالة:** RUNNING (منذ 20 دقيقة)
-- **آخر فحص للمنصة:** 00:45:14 (اليمن)
+- **الحالة:** RUNNING (منذ 0 دقيقة)
+- **آخر فحص للمنصة:** 02:17:54 (اليمن)
 - **مسابقات مؤهلة الآن:** 0
-- **مسابقات مرفوضة في هذا الفحص:** 112
+- **مسابقات مرفوضة في هذا الفحص:** 111
 - **إجمالي ما تمت محاولته:** 8
 - **المهمة الحالية:** لا شيء
 
@@ -20,9 +20,9 @@
 - `u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5` — paid entry (0.95)
 - `u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186f` — paid entry (1.75)
 - `u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-b13c8c` — paid entry (0.95)
-- `u-luna-dev-exact-exact-cover-benchmark-python-7f09e299` — paid entry (1.75)
 - `u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31` — paid entry (1.75)
 - `u-kin-exact-0-1-knapsack-fast-64-instance-solver-54257288` — paid entry (1.2)
 - `u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271` — paid entry (1.75)
+- `u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e4` — paid entry (1.75)
 
 _يُحدَّث كل 5 دقائق تلقائياً من hunt.py._
