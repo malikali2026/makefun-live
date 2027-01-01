@@ -1,12 +1,12 @@
 # 🟢 الصيّاد يعمل — Live Status
 
-**آخر نبضة:** 2027-01-01 04:13:47 بتوقيت اليمن (UTC+3)
-**UTC:** 2027-01-01 01:13:47
+**آخر نبضة:** 2027-01-01 20:45:59 بتوقيت اليمن (UTC+3)
+**UTC:** 2027-01-01 17:45:59
 
-- **الحالة:** RUNNING (منذ 112 دقيقة)
-- **آخر فحص للمنصة:** 04:13:47 (اليمن)
+- **الحالة:** RUNNING (منذ 0 دقيقة)
+- **آخر فحص للمنصة:** 20:45:59 (اليمن)
 - **مسابقات مؤهلة الآن:** 0
-- **مسابقات مرفوضة في هذا الفحص:** 109
+- **مسابقات مرفوضة في هذا الفحص:** 100
 - **إجمالي ما تمت محاولته:** 8
 - **المهمة الحالية:** لا شيء
 
@@ -14,15 +14,15 @@
 
 - `u-vinzsenzo-solana-1h-bars-sprint-7b8f6397` — closed
 - `desk-sharpe-climb-20261217` — closed
-- `u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6` — paid entry (1.75)
-- `u-anhtan7d123-skyscrapers-blitz-fastest-exact-solver-feb96c6` — paid entry (1.75)
-- `u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a77` — paid entry (0.5)
-- `u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5` — paid entry (0.95)
-- `u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186f` — paid entry (1.75)
-- `u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-b13c8c` — paid entry (0.95)
-- `u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31` — paid entry (1.75)
-- `u-kin-exact-0-1-knapsack-fast-64-instance-solver-54257288` — paid entry (1.2)
 - `u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271` — paid entry (1.75)
 - `u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e4` — paid entry (1.75)
+- `u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d` — paid entry (1.75)
+- `u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a` — paid entry (0.95)
+- `u-bryanphan-hungarian-assignment-blitz-fastest-min-a52ea54a` — paid entry (1.75)
+- `u-bryanphan-takuzu-blitz-fastest-exact-binary-grid-06c099ea` — paid entry (1.75)
+- `u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa` — paid entry (0.95)
+- `u-luna-dev-python-bin-packing-performance-sprint-f6bd124f` — paid entry (1.75)
+- `u-luna-dev-exact-chinese-postman-benchmark-python-f400955c` — paid entry (1.75)
+- `u-kiencx-7-puzzle-blitz-fastest-exact-2x4-sliding-741c4530` — paid entry (1.75)
 
 _يُحدَّث كل 5 دقائق تلقائياً من hunt.py._
